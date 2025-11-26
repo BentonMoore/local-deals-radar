@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "996949293135",
+    "project_id": "local-deals-radar-8d096",
+    "storage_bucket": "local-deals-radar-8d096.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:996949293135:android:23414990f366dc8457123a",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAao9D0vS6D40EDnhygCWmC3PHm3Slgg0U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
